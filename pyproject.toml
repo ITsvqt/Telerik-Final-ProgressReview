@@ -1,0 +1,17 @@
+[project]
+name = "telerik-final-progressreview"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ITsvqt", email = "c.istatkov@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+telerik-final-progressreview = "telerik_final_progressreview:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
